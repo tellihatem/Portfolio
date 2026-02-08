@@ -22,7 +22,13 @@
 
 # misc
 .DS_Store
+Thumbs.db
+Desktop.ini
 *.pem
+
+# markdown (keep only README)
+*.md
+!README.md
 
 # debug
 npm-debug.log*
@@ -39,3 +45,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.windsurf/
+
+# OS files
+*.thumbs
+ehthumbs.db
+
+# images outside project
+*.jpg
+!public/*.jpg

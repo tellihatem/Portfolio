@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+
+# HT.
+
+### Hatem Telli — Portfolio
+
+A modern, animated, and fully internationalized developer portfolio built with Next.js 16, Tailwind CSS 4, and Framer Motion.
+
+**[thodz.site/hatem](https://thodz.site/hatem)**
+
+</div>
+
+---
+
+## Preview
+
+> Full-Stack Developer & Digital Craftsman — Building beautiful, performant, and secure digital solutions.
+
+## Tech Stack
+
+| Layer | Technologies |
+|-------|-------------|
+| **Framework** | Next.js 16 (App Router) |
+| **Language** | TypeScript |
+| **Styling** | Tailwind CSS 4 |
+| **Animations** | Framer Motion, Three.js, Lenis |
+| **i18n** | next-intl (English, French, Arabic with RTL) |
+| **Theming** | next-themes (Light / Dark) |
+| **AI Chat** | OpenRouter API (DeepSeek) |
+| **Email** | EmailJS |
+
+## Features
+
+- **Animated UI** — Custom cursor, particle background, magnetic buttons, scroll reveals, tilt cards, and text scramble effects
+- **AI Assistant** — Embedded chatbot powered by OpenRouter that answers questions about Hatem's skills and experience
+- **Internationalization** — Full i18n support for English, French, and Arabic (RTL) across every component
+- **Dark / Light Mode** — System-aware theme toggle with smooth transitions
+- **Responsive** — Mobile-first design with adaptive navigation
+- **Performance** — Dynamic imports, lazy loading, and SSR/SSG optimizations
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── [locale]/        # i18n route — layout + page
+│   └── api/chat/        # AI chat API route
+├── components/
+│   ├── animations/      # CustomCursor, ParticleBackground, TextScramble, etc.
+│   ├── layout/          # Navbar, Footer, LanguageSwitcher, ThemeToggle
+│   ├── sections/        # Hero, About, Skills, Projects, Contact
+│   └── ui/              # AiChat, Skeleton, TiltCard, ScrollReveal
+├── i18n/                # Routing, navigation, request config
+└── middleware.ts        # Locale detection middleware
+messages/
+├── en.json              # English translations
+├── fr.json              # French translations
+└── ar.json              # Arabic translations
+```
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Set up environment variables
+cp .env.example .env.local
+# Add your OPENROUTER_API_KEY, EmailJS keys, etc.
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description |
+|----------|-------------|
+| `OPENROUTER_API_KEY` | API key for the AI chat assistant |
+| `NEXT_PUBLIC_EMAILJS_SERVICE_ID` | EmailJS service ID |
+| `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` | EmailJS template ID |
+| `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY` | EmailJS public key |
 
-## Learn More
+## Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is personal and not open for redistribution.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+<div align="center">
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with passion by **[Hatem Telli](https://github.com/tellihatem)**
+
+</div>

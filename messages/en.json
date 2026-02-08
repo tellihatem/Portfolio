@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Hatem Telli",
+    "title": "Full-Stack Developer & Digital Craftsman",
+    "subtitle": "I architect elegant solutions across the entire digital spectrum from pixel perfect frontends to bulletproof backends, intelligent AI systems to fortified cybersecurity. I don't just write code; I engineer experiences.",
+    "cta_work": "View My Work",
+    "cta_contact": "Get In Touch",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A passionate developer dedicated to building beautiful, performant, and secure digital solutions",
+    "stats": {
+      "experience": { "number": "6+", "label": "Years", "sublabel": "of Experience" },
+      "projects": { "number": "52+", "label": "Projects", "sublabel": "Completed" },
+      "quality": { "number": "100%", "label": "Quality", "sublabel": "Focused" },
+      "solver": { "number": "24/7", "label": "Problem", "sublabel": "Solver" }
+    },
+    "timeline": {
+      "title": "Career",
+      "title_highlight": "Timeline",
+      "items": [
+        { "year": "2020", "title": "Website Developer", "description": "Started building responsive websites and web applications using modern frameworks and best practices" },
+        { "year": "2021", "title": "Mobile Developer", "description": "Expanded into cross-platform mobile development, creating native-quality apps for iOS and Android" },
+        { "year": "2022", "title": "Bachelor's in Informatique", "description": "Earned a degree in Computer Science, deepening knowledge in algorithms, data structures, and software engineering" },
+        { "year": "2023", "title": "Cybersecurity", "description": "Focused on penetration testing, network security, and building secure systems from the ground up" },
+        { "year": "2023", "title": "Desktop Applications", "description": "Developed powerful desktop applications" },
+        { "year": "2024", "title": "Machine Learning & Deep Learning", "description": "Dove deep into AI, building intelligent models with PyTorch and computer vision" },
+        { "year": "2024", "title": "Master's Degree in Cryptography & Security", "description": "Completed advanced studies in cryptographic systems, information security, and secure protocol design" },
+        { "year": "2025", "title": "Agents & Automation", "description": "Created AI-powered agents and automated complex workflows with n8n" },
+        { "year": "2026", "title": "Computer Vision Researcher", "description": "Conducting research in advanced computer vision, pushing the boundaries of visual AI systems" },
+        { "year": "Current", "title": "Payment Gateway Manager", "description": "Managing and architecting secure payment gateway integrations and financial technology solutions" }
+      ]
+    }
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "subtitle": "Technologies I command",
+    "domains": {
+      "web": {
+        "title": "Web",
+        "description": "Full-stack web development from pixel-perfect frontends to scalable backend architectures",
+        "tags": "Full Stack, Responsive, REST APIs, SSR/SSG, SEO Optimized, Real-time"
+      },
+      "mobile": {
+        "title": "Mobile",
+        "description": "Developing native-quality cross-platform mobile applications",
+        "tags": "Cross Platform, Native Performance, Offline First, Push Notifications"
+      },
+      "desktop": {
+        "title": "Desktop",
+        "description": "Engineering powerful and performant desktop applications",
+        "tags": "High Performance, Native UI, System Integration, Multithreading"
+      },
+      "ml": {
+        "title": "ML & DL",
+        "description": "Building intelligent systems with machine learning and deep learning",
+        "tags": "Computer Vision, Data Pipelines, Model Training, Image Processing"
+      },
+      "automation": {
+        "title": "Automation & Agents",
+        "description": "Creating AI-powered agents and automating complex workflows",
+        "tags": "CI/CD, Scripting, Cloud Deployment, Workflow Orchestration"
+      },
+      "cybersecurity": {
+        "title": "Cybersecurity",
+        "description": "Securing systems, identifying vulnerabilities, and hardening defenses",
+        "tags": "Pen Testing, Threat Analysis, Secure Architecture, Encryption"
+      }
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of my recent work",
+    "view_code": "View Code",
+    "view_live": "Live Demo",
+    "view_all": "View All Projects",
+    "items": {
+      "focuslock": {
+        "title": "FocusLock",
+        "description": "A productivity application designed to help users maintain focus by blocking distracting websites and apps during work sessions."
+      },
+      "custom": {
+        "title": "Custom",
+        "description": "A customizable toolkit and component library built for rapid development and consistent design systems."
+      },
+      "thodz": {
+        "title": "THODZ Social Media",
+        "description": "A full-featured social media platform with real-time messaging, content sharing, and community features."
+      },
+      "medicare": {
+        "title": "Medicare",
+        "description": "A healthcare management system streamlining patient records, appointments, and medical data with intuitive interfaces."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something extraordinary together",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Something went wrong. Please try again."
+  },
+  "chat": {
+    "header_title": "Ask about Hatem",
+    "header_subtitle": "AI-powered assistant",
+    "welcome": "Hi! I'm Hatem's AI assistant",
+    "welcome_sub": "Ask me anything about his skills, experience, or career!",
+    "prompt_skills": "What are Hatem's skills?",
+    "prompt_experience": "Tell me about his experience",
+    "prompt_tech": "What technologies does he use?",
+    "input_placeholder": "Ask about Hatem...",
+    "thinking": "Thinking...",
+    "error_response": "Sorry, I'm having trouble responding right now. Please try again.",
+    "error_connection": "Connection error. Please check your internet and try again.",
+    "error_quick": "Sorry, something went wrong. Please try again.",
+    "view": "View",
+    "section_about": "About Me",
+    "section_skills": "Skills & Expertise",
+    "section_projects": "Projects",
+    "section_contact": "Contact",
+    "bubble_ask": "💬 Ask me!",
+    "bubble_help": "👋 Need help?",
+    "bubble_question": "🤖 Have a question?"
+  },
+  "footer": {
+    "bio": "Crafting exceptional digital experiences with cutting-edge technology. Passionate about turning ideas into reality through clean code and creative solutions.",
+    "location": "Algeria",
+    "quick_links": "Quick Links",
+    "connect": "Let's Connect",
+    "available": "Available for freelance",
+    "open": "Open to new opportunities",
+    "get_in_touch": "Get in Touch",
+    "designed": "Made with",
+    "and": "and",
+    "by": "by",
+    "rights": "All rights reserved."
+  }
+}

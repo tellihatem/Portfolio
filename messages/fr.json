@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Hatem Telli",
+    "title": "Développeur Full-Stack & Artisan Numérique",
+    "subtitle": "J'architecte des solutions élégantes à travers tout le spectre numérique, des interfaces pixel-perfect aux backends robustes, des systèmes d'IA intelligents à la cybersécurité renforcée. Je ne fais pas que coder ; je conçois des expériences.",
+    "cta_work": "Voir Mes Projets",
+    "cta_contact": "Me Contacter",
+    "scroll": "Défiler pour explorer"
+  },
+  "about": {
+    "title": "À Propos",
+    "subtitle": "Un développeur passionné dédié à créer des solutions numériques belles, performantes et sécurisées",
+    "stats": {
+      "experience": { "number": "6+", "label": "Années", "sublabel": "d'Expérience" },
+      "projects": { "number": "52+", "label": "Projets", "sublabel": "Réalisés" },
+      "quality": { "number": "100%", "label": "Qualité", "sublabel": "Axée" },
+      "solver": { "number": "24/7", "label": "Résolveur", "sublabel": "de Problèmes" }
+    },
+    "timeline": {
+      "title": "Parcours",
+      "title_highlight": "Professionnel",
+      "items": [
+        { "year": "2020", "title": "Développeur Web", "description": "Début de la création de sites web responsifs et d'applications web avec des frameworks modernes" },
+        { "year": "2021", "title": "Développeur Mobile", "description": "Expansion vers le développement mobile cross-platform, création d'apps de qualité native" },
+        { "year": "2022", "title": "Licence en Informatique", "description": "Obtention d'un diplôme en informatique, approfondissement des algorithmes et de l'ingénierie logicielle" },
+        { "year": "2023", "title": "Cybersécurité", "description": "Focus sur les tests de pénétration, la sécurité réseau et la construction de systèmes sécurisés" },
+        { "year": "2023", "title": "Applications Desktop", "description": "Développement d'applications desktop puissantes" },
+        { "year": "2024", "title": "Machine Learning & Deep Learning", "description": "Plongée dans l'IA, construction de modèles intelligents avec PyTorch et la vision par ordinateur" },
+        { "year": "2024", "title": "Master en Cryptographie & Sécurité", "description": "Études avancées en systèmes cryptographiques, sécurité de l'information et conception de protocoles sécurisés" },
+        { "year": "2025", "title": "Agents & Automatisation", "description": "Création d'agents IA et automatisation de workflows complexes avec n8n" },
+        { "year": "2026", "title": "Chercheur en Vision par Ordinateur", "description": "Recherche en vision par ordinateur avancée, repoussant les limites des systèmes d'IA visuelle" },
+        { "year": "Actuel", "title": "Gestionnaire de Passerelle de Paiement", "description": "Gestion et architecture d'intégrations de passerelles de paiement sécurisées et solutions fintech" }
+      ]
+    }
+  },
+  "skills": {
+    "title": "Compétences & Expertise",
+    "subtitle": "Les technologies que je maîtrise",
+    "domains": {
+      "web": {
+        "title": "Web",
+        "description": "Développement web full-stack, des interfaces pixel-perfect aux architectures backend évolutives",
+        "tags": "Full Stack, Responsive, REST APIs, SSR/SSG, SEO Optimisé, Temps Réel"
+      },
+      "mobile": {
+        "title": "Mobile",
+        "description": "Développement d'applications mobiles cross-platform de qualité native",
+        "tags": "Cross Platform, Performance Native, Offline First, Notifications Push"
+      },
+      "desktop": {
+        "title": "Desktop",
+        "description": "Ingénierie d'applications desktop puissantes et performantes",
+        "tags": "Haute Performance, UI Native, Intégration Système, Multithreading"
+      },
+      "ml": {
+        "title": "ML & DL",
+        "description": "Construction de systèmes intelligents avec l'apprentissage automatique et profond",
+        "tags": "Vision par Ordinateur, Pipelines de Données, Entraînement de Modèles, Traitement d'Images"
+      },
+      "automation": {
+        "title": "Automatisation & Agents",
+        "description": "Création d'agents IA et automatisation de workflows complexes",
+        "tags": "Scripting, Déploiement Cloud, Orchestration de Workflows"
+      },
+      "cybersecurity": {
+        "title": "Cybersécurité",
+        "description": "Sécurisation des systèmes, identification des vulnérabilités et renforcement des défenses",
+        "tags": "Tests de Pénétration, Analyse de Menaces, Architecture Sécurisée, Chiffrement"
+      }
+    }
+  },
+  "projects": {
+    "title": "Projets Vedettes",
+    "subtitle": "Une sélection de mes travaux récents",
+    "view_code": "Voir le Code",
+    "view_live": "Démo Live",
+    "view_all": "Voir Tous les Projets",
+    "items": {
+      "focuslock": {
+        "title": "FocusLock",
+        "description": "Une application de productivité conçue pour aider les utilisateurs à maintenir leur concentration en bloquant les sites et applications distrayants."
+      },
+      "custom": {
+        "title": "Custom",
+        "description": "Une boîte à outils personnalisable et bibliothèque de composants construite pour un développement rapide et des systèmes de design cohérents."
+      },
+      "thodz": {
+        "title": "THODZ Social Media",
+        "description": "Une plateforme de médias sociaux complète avec messagerie en temps réel, partage de contenu et fonctionnalités communautaires."
+      },
+      "medicare": {
+        "title": "Medicare",
+        "description": "Un système de gestion de santé rationalisant les dossiers patients, les rendez-vous et les données médicales avec des interfaces intuitives."
+      }
+    }
+  },
+  "contact": {
+    "title": "Me Contacter",
+    "subtitle": "Construisons quelque chose d'extraordinaire ensemble",
+    "name": "Votre Nom",
+    "email": "Votre Email",
+    "message": "Votre Message",
+    "send": "Envoyer le Message",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé avec succès !",
+    "error": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "chat": {
+    "header_title": "Demandez à propos de Hatem",
+    "header_subtitle": "Assistant propulsé par l'IA",
+    "welcome": "Salut ! Je suis l'assistant IA de Hatem",
+    "welcome_sub": "Posez-moi des questions sur ses compétences, son expérience ou sa carrière !",
+    "prompt_skills": "Quelles sont les compétences de Hatem ?",
+    "prompt_experience": "Parlez-moi de son expérience",
+    "prompt_tech": "Quelles technologies utilise-t-il ?",
+    "input_placeholder": "Demandez à propos de Hatem...",
+    "thinking": "Réflexion...",
+    "error_response": "Désolé, j'ai du mal à répondre pour le moment. Veuillez réessayer.",
+    "error_connection": "Erreur de connexion. Vérifiez votre connexion internet et réessayez.",
+    "error_quick": "Désolé, une erreur est survenue. Veuillez réessayer.",
+    "view": "Voir",
+    "section_about": "À Propos",
+    "section_skills": "Compétences & Expertise",
+    "section_projects": "Projets",
+    "section_contact": "Contact",
+    "bubble_ask": "💬 Demandez-moi !",
+    "bubble_help": "👋 Besoin d'aide ?",
+    "bubble_question": "🤖 Une question ?"
+  },
+  "footer": {
+    "bio": "Créer des expériences numériques exceptionnelles avec une technologie de pointe. Passionné par la transformation des idées en réalité grâce à un code propre et des solutions créatives.",
+    "location": "Algérie",
+    "quick_links": "Liens Rapides",
+    "connect": "Connectons-nous",
+    "available": "Disponible en freelance",
+    "open": "Ouvert aux nouvelles opportunités",
+    "get_in_touch": "Me Contacter",
+    "designed": "Fait avec",
+    "and": "et",
+    "by": "par",
+    "rights": "Tous droits réservés."
+  }
+}
